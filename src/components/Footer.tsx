@@ -37,7 +37,7 @@ export default function Footer() {
                 The Lake Vibe
               </span>
               <span className="text-[10px] uppercase tracking-widest text-[#FFF]/50 font-sans block -mt-1">
-                A Triptadka Luxury Sanctuary
+                A Lake Vibe Villa Luxury Sanctuary
               </span>
             </div>
           </button>
@@ -129,7 +129,7 @@ export default function Footer() {
               <div>
                 <span className="block text-[10px] uppercase text-[#FFF]/55">Enquiry mail</span>
                 <a href="mailto:booking@triptadka.in" className="hover:text-brand-secondary font-bold">
-                  booking@triptadka.in
+                  booking@thelakevibevilla.com
                 </a>
               </div>
             </div>
@@ -158,7 +158,7 @@ export default function Footer() {
           &copy; {new Date().getFullYear()} The Lake Vibe Private Pool Villa. All rights reserved.
         </span>
         <div className="flex items-center gap-1.5">
-          <span>A Natural Lake Pawna Property managed under Triptadka hospitality corridors. Built with</span>
+          <span>A premium lakeside retreat crafted for unforgettable stays. Built with</span>
           <Heart className="w-3.5 h-3.5 text-red-400 fill-red-400" />
           <span>incorporation.</span>
         </div>
