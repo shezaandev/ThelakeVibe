@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#7BA7BC"/>
+  <rect x="20" y="20" width="560" height="560" fill="none" stroke="rgba(255, 255, 255, 0.2)" stroke-width="2" stroke-dasharray="8 6" rx="10"/>
+  <g transform="translate(300, 300)">
+    <text y="-80" font-family="'Inter', system-ui, sans-serif" font-size="20" font-weight="900" fill="#FFF" opacity="0.5" text-anchor="middle" letter-spacing="4">✦ PLACEHOLDER ✦</text>
+    <text y="-20" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="28" font-weight="800" fill="#FFF" text-anchor="middle" letter-spacing="-0.5">gallery-pawna-lake-horizon.jpg</text>
+    <text y="30" font-family="'Inter', system-ui, sans-serif" font-size="18" font-weight="600" fill="#FFF" opacity="0.9" text-anchor="middle">TRANQUIL PAWNA HORIZON VIEW</text>
+    <text y="75" font-family="'Inter', system-ui, sans-serif" font-size="12" font-weight="500" fill="#FFF" opacity="0.6" text-anchor="middle">Aspect: 1:1 | Recommended: Clear day mountain backdrop over lakebed</text>
+  </g>
+</svg>

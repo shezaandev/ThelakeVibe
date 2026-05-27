@@ -1,0 +1,6 @@
+{
+  "name": "The Lake Vibe Pool Villa",
+  "description": "Official website for The Lake Vibe Private 3 BHK Pool Villa on the shores of Pawna Lake, Lonavala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
