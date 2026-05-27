@@ -128,7 +128,7 @@ export default function Footer() {
               <Mail className="w-4 h-4 text-brand-secondary" />
               <div>
                 <span className="block text-[10px] uppercase text-[#FFF]/55">Enquiry mail</span>
-                <a href="mailto:booking@triptadka.in" className="hover:text-brand-secondary font-bold">
+                <a href="mailto:booking@thelakevibevilla.in" className="hover:text-brand-secondary font-bold">
                   booking@thelakevibevilla.com
                 </a>
               </div>
